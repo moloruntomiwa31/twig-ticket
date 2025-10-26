@@ -1,0 +1,19 @@
+# Dependencies
+/vendor/
+
+# Data files
+/data/
+
+# Composer
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
